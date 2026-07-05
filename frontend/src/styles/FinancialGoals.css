@@ -1,0 +1,138 @@
+.goals-container {
+  background-color: #1e1e1e; /* Dark grey background for whole section */
+  padding: 2rem;
+  border-radius: 1rem;
+  color: #e5e5e5; /* Light grey text */
+  min-height: 100vh;
+}
+
+.goal-intro {
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #d1d1d1;
+  background-color: #2a2a2a;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.goal-item {
+  background-color: #2e2e2e; /* Darker grey for cards */
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.goal-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #f5f5f5;
+}
+
+.progress-bar {
+  background-color: #3a3a3a;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 10px;
+  margin-bottom: 0.5rem;
+}
+
+.progress {
+  height: 100%;
+  background-color: #10b981; /* Teal/Green progress */
+  transition: width 0.5s ease-in-out;
+}
+
+.goal-values {
+  font-size: 0.9rem;
+  color: #c9c9c9;
+}
+
+.add-goal-form {
+  background-color: #2e2e2e;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-radius: 0.75rem;
+}
+
+.add-goal-form input,
+.add-goal-form button {
+  margin: 0.25rem 0;
+  padding: 0.5rem;
+  width: 100%;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.add-goal-form input {
+  background-color: #1e1e1e;
+  color: #f5f5f5;
+}
+
+.add-goal-form button {
+  background-color: #10b981;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.goal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.goal-actions button {
+  background-color: #444;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.7rem;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.goal-feedback {
+  font-size: 0.95rem;
+  margin-top: 8px;
+}
+
+.goal-feedback-motivation {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.goal-message {
+  display: block;
+  margin: 5px 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.goal-message.saving-left {
+  color: #ff9800;
+}
+
+.goal-message.progress-msg {
+  color: #00bcd4;
+}
+
+.goal-message.achieved {
+  color: #4caf50;
+  font-size: 1.4rem;
+  animation: pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.05);
+  }
+}

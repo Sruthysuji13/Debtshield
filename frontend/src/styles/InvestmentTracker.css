@@ -1,0 +1,129 @@
+.investment-tracker-container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .investment-tracker-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #0f172a;
+    text-align: center;
+  }
+  
+  .input-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+  }
+  
+  .input-form input {
+    flex: 1 1 200px;
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  .input-form button {
+    padding: 0.7rem 1.5rem;
+    background-color: #2563eb;
+    color: white;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .input-form button:hover {
+    background-color: #1d4ed8;
+  }
+  
+  .summary-card {
+    background-color: #ecfdf5;
+    border-left: 6px solid #10b981;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #065f46;
+  }
+  
+  .table-section {
+    margin-top: 2rem;
+  }
+  
+  .table-section h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: #0f172a;
+  }
+  
+  .table-section table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .table-section th, .table-section td {
+    padding: 0.9rem 1rem;
+    text-align: left;
+  }
+  
+  .table-section th {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    font-weight: 600;
+  }
+  
+  .table-section  {
+    background-color: #bacad4;
+    color:#0f172a
+  }
+  
+  .chart-container {
+    margin-top: 2.5rem;
+  }
+  .stock-reference {
+    margin-top: 20px;
+    background: #f9fafb;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .stock-reference h4 {
+    margin-bottom: 10px;
+    color: #374151;
+  }
+  
+  .ticker-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .ticker-chip {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s ease;
+  }
+  
+  .ticker-chip:hover {
+    background-color: #bae6fd;
+  }
+  

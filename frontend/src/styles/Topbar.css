@@ -1,0 +1,43 @@
+.topbar {
+    height: 70px;
+    width:750px;
+    background-color: #4e4f53;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 0;
+    left: 100px; /* to accommodate sidebar width */
+    z-index: 1000;
+    border-bottom: 1px solid #e0e0e0;
+    margin-left: 240px;
+  }
+  
+  .topbar-left h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+  }
+  
+  .topbar-left p {
+    font-size: 14px;
+    color: #7a7a7a;
+    margin: 2px 0 0 0;
+  }
+  
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .icon {
+    font-size: 22px;
+    cursor: pointer;
+    color: #333;
+  }
+  
+  .profile-icon {
+    font-size: 28px;
+  }
+  

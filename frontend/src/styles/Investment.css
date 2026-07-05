@@ -1,0 +1,216 @@
+.academy-container {
+    background-color: #a8abad;
+    margin: 2rem auto;
+    padding: 2rem;
+    max-width: 950px;
+    border-radius: 1rem;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  }
+  
+  .academy-container h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #1f2937;
+    text-align: center;
+  }
+  
+  .tab-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+  }
+  
+  .tab-buttons button {
+    background-color: #f4f4f8;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    color: #374151;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .tab-buttons button:hover {
+    background-color: #d1d5db;
+  }
+  
+  .tab-buttons .active-tab {
+    background-color: #202122;
+    color: #ffffff;
+    font-weight: 600;
+  }
+  
+  .tab-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .info-box {
+    background-color: #dbdcdf;
+    border-left: 4px solid #1e1e1f;
+    padding: 1.25rem;
+    border-radius: 0.5rem;
+    color: #1f2937;
+    font-size: 1.05rem;
+    line-height: 1.7rem;
+  }
+  
+  .chart-section {
+    background-color: #1f2937;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    color: white;
+  }
+  
+  .chart-section h4 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    color: #f9fafb;
+  }
+  
+  /* Quiz Styles */
+  .quiz-section {
+    padding: 1rem;
+    border: 2px dashed #1f1f1f;
+    background-color: #eef2ff;
+    border-radius: 1rem;
+  }
+  
+  .quiz-question {
+    margin-bottom: 1.5rem;
+  }
+  
+  .quiz-question h4 {
+    margin-bottom: 0.5rem;
+    color: #0f0f0f;
+    font-size: 1.1rem;
+  }
+  
+  .quiz-option {
+    display: block;
+    background-color: #dbeafe;
+    color: #0f0f0f;
+    padding: 0.6rem 1rem;
+    margin: 0.3rem 0;
+    border-radius: 0.5rem;
+    text-align: left;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+  }
+  
+  .quiz-option:hover {
+    background-color: #bfdbfe;
+  }
+  
+  .quiz-option.selected {
+    background-color: #101111;
+    color: white;
+    font-weight: bold;
+  }
+  
+  .submit-btn {
+    background-color: #2563eb;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    border: none;
+    margin-top: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .submit-btn:hover {
+    background-color: #1d4ed8;
+  }
+  
+  .quiz-results {
+    margin-top: 1.5rem;
+    background-color: #fef3c7;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    color: #92400e;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  .tab-content p {
+    font-size: 1rem;
+    color: #1e293b;
+    line-height: 1.6;
+  }
+  
+  .tab-content strong {
+    color: #0f172a;
+    font-size: 1.2rem;
+    display: block;
+    margin: 1rem 0 0.5rem 0;
+  }
+  
+  .tab-content ul {
+    margin-left: 1.5rem;
+    padding-left: 0;
+    list-style: none;
+  }
+  
+  .tab-content ul li {
+    margin-bottom: 0.6rem;
+    font-size: 1rem;
+    color: #334155;
+    position: relative;
+    padding-left: 1.2rem;
+  }
+  
+  .tab-content ul li::before {
+    content: '📌';
+    position: absolute;
+    left: 0;
+  }
+  .investment-section {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #1e293b;
+  }
+  
+  .section-heading {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 1.2rem;
+    color: #0f172a;
+  }
+  
+  .subheading {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0.5rem 0 1rem;
+    color: #334155;
+  }
+  
+  .bullet-points li, .key-takeaways li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    list-style: none;
+    position: relative;
+    padding-left: 24px;
+  }
+  
+  .bullet-points li::before,
+  .key-takeaways li::before {
+    content: '✔️';
+    position: absolute;
+    left: 0;
+  }
+  
+  .takeaway {
+    font-weight: 600;
+    font-size: 17px;
+    margin-top: 1.5rem;
+    color: #0369a1;
+  }
+  
